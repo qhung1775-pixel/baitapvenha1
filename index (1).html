@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thẻ tin Nghệ An</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --brand: #6a1b9a;
+      --brand-hover: #52157a;
+      --border: #e8e8e8;
+      --bg: #fff;
+      --pink-bg: #ffe6f2;
+      --text: #222;
+      --muted: #555;
+    }
+
+    body {
+      background: #f7f8fa;
+      font-family: 'Inter', sans-serif;
+      padding: 40px;
+      color: var(--text);
+    }
+
+    .card {
+      max-width: 680px;
+      margin: auto;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+      overflow: hidden;
+    }
+
+    .media {
+      background: var(--pink-bg);
+      padding: 10px;
+    }
+
+    .media img {
+      width: 100%;
+      display: block;
+      border-radius: 8px;
+    }
+
+    .content {
+      padding: 20px;
+    }
+
+    .headline {
+      font-size: 20px;
+      font-weight: 700;
+      margin: 0 0 10px;
+      line-height: 1.4;
+    }
+
+    .headline a {
+      color: var(--brand);
+      text-decoration: none;
+    }
+
+    .headline a:hover {
+      text-decoration: underline;
+      color: var(--brand-hover);
+    }
+
+    ul {
+      margin: 10px 0 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+      color: var(--muted);
+    }
+
+    li a {
+      text-decoration: none;
+      color: var(--muted);
+    }
+
+    li a:hover {
+      text-decoration: underline;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <article class="card">
+    <div class="media">
+      <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=1400&auto=format&fit=crop" 
+           alt="Học sinh xem kết quả thi vào lớp 10" />
+    </div>
+    <div class="content">
+      <h2 class="headline">
+        <a href="#">Nghệ An 4/441 bài thi vào lớp 10 thay đổi điểm sau chấm phúc khảo</a>
+      </h2>
+      <ul>
+        <li><a href="#">Mốc thời gian thí sinh cần nhớ sau kỳ thi THPT Quốc gia 2019</a></li>
+        <li><a href="#">Có cần thiết phải chấm lại toàn bộ những bài thi Ngữ văn có điểm cao?</a></li>
+        <li><a href="#">Xử lý như thế nào nếu điểm bài thi Ngữ văn lệch nhau giữa 2 lần chấm?</a></li>
+      </ul>
+    </div>
+  </article>
+</body>
+</html>
